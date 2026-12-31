@@ -46,7 +46,7 @@ A tank that starts fully hot looks better than it is. After a few charge and dis
 | 1.27 | 49.7 | 52.0 | 53.3 |
 | 1.50 | 47.0 | 49.0 | 50.0 |
 
-Both cases start with a straight-line temperature profile, from 720 °C at the wall to 32 °C outside. A 6-hour calculation suggests that 1.27 m is enough. Heat takes about 37 days to cross that thickness, so 6 hours is too short to judge it. With the wall held at 720 °C, 1.27 m passes the 50 °C limit, and 1.50 m is needed.
+Both cases start with a straight-line temperature profile, from 720 °C at the wall to 32 °C outside. A 6-hour calculation suggests that 1.27 m is enough. Heat takes about 37 days to cross that thickness, so 6 hours is too short to judge it. With the wall held at 720 °C, the outside of 1.27 m rises above the 50 °C limit within a day, so 1.50 m is needed.
 
 ## Files
 
